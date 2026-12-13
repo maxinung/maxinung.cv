@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAXINUNG — maxinung.cv</title>
+<meta name="description" content="Semua link Maxinung dalam satu tempat: info gratisan AI/API, toko desain, produk digital, dan konten.">
+<meta property="og:title" content="MAXINUNG — maxinung.cv">
+<meta property="og:description" content="Gratisan AI/API tiap hari, produk digital, desain kaos, drama & animasi. Semua dalam satu tempat.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maxinung.cv/">
+<meta property="og:image" content="https://maxinung.cv/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://maxinung.cv/og.png">
+<meta name="theme-color" content="#07070c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f2b63c'/%3E%3Cstop offset='1' stop-color='%23ff5c28'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='26' fill='url(%23g)'/%3E%3Ctext x='50' y='72' font-family='Arial,sans-serif' font-size='62' font-weight='900' text-anchor='middle' fill='%2314100a'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#07070c; --ink:#f5f1e8; --muted:#a49e92; --line:rgba(245,241,232,.12);
+  --gold:#f2b63c; --ember:#ff5c28; --violet:#7c5cff; --teal:#19d3b4; --pink:#ff4d8d;
+}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;min-height:100vh}
+/* aurora background */
+.aurora{position:fixed;inset:-20%;z-index:-2;filter:blur(70px);opacity:.55;pointer-events:none;
+  background:
+    radial-gradient(38% 32% at 18% 12%,rgba(255,92,40,.55),transparent 70%),
+    radial-gradient(34% 30% at 85% 8%,rgba(124,92,255,.6),transparent 70%),
+    radial-gradient(40% 34% at 78% 88%,rgba(25,211,180,.4),transparent 70%),
+    radial-gradient(36% 30% at 10% 92%,rgba(242,182,60,.45),transparent 70%);
+  animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{from{transform:rotate(0) scale(1)}to{transform:rotate(6deg) scale(1.12) translate(2%,-2%)}}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E")}
+.glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;
+  background:radial-gradient(circle,rgba(242,182,60,.14),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
+main{position:relative;z-index:1;width:min(600px,100%);margin:0 auto;padding:56px 20px 44px}
+/* hero */
+.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.top .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-right:8px;box-shadow:0 0 12px var(--teal);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero{margin-top:44px;text-align:left}
+.avatar{width:92px;height:92px;border-radius:28px;position:relative;display:grid;place-items:center;
+  font-size:44px;font-weight:900;color:#14100a;background:linear-gradient(135deg,var(--gold),var(--ember));
+  box-shadow:0 18px 50px rgba(255,92,40,.4);transform:rotate(-4deg)}
+.avatar::after{content:"";position:absolute;inset:-7px;border-radius:34px;border:1.5px dashed rgba(242,182,60,.55);animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{margin-top:30px;font-size:clamp(52px,14vw,88px);line-height:.92;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
+h1 .stroke{display:block;color:transparent;-webkit-text-stroke:2px var(--ink)}
+h1 .fill{display:block;background:linear-gradient(92deg,var(--gold),var(--ember) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.handle{margin-top:14px;font-size:17px;font-weight:700;color:var(--gold)}
+.bio{margin-top:10px;color:var(--muted);font-size:16px;line-height:1.65;max-width:480px}
+.bio b{color:var(--ink)}
+/* ticker */
+.ticker{margin:36px 0 0;border-radius:0;border-block:1px solid var(--line);padding:11px 0;overflow:hidden;white-space:nowrap;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ticker .track{display:inline-block;animation:tick 26s linear infinite;font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.ticker span{margin:0 14px}.ticker .s{color:var(--gold)}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
+.stat{border:1px solid var(--line);border-radius:18px;padding:16px 14px;background:rgba(255,255,255,.03);backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:26px;font-weight:900}
+.stat span{display:block;margin-top:3px;color:var(--muted);font-size:12px;line-height:1.4}
+/* sections & cards */
+h2{margin:40px 2px 14px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+a.card{position:relative;display:flex;align-items:center;gap:16px;padding:20px;margin-bottom:12px;border-radius:22px;
+  color:var(--ink);text-decoration:none;border:1px solid var(--line);overflow:hidden;
+  background:linear-gradient(150deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
+  backdrop-filter:blur(10px);transition:transform .25s cubic-bezier(.2,.9,.3,1.4),border-color .25s}
+a.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 180px at var(--mx,50%) var(--my,50%),var(--wash,rgba(242,182,60,.16)),transparent 70%);opacity:0;transition:opacity .25s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px) scale(1.012);border-color:var(--edge,var(--gold));outline:none}
+a.card:hover::before{opacity:1}
+.badge{flex:none;width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:26px;
+  background:var(--chip,linear-gradient(135deg,var(--gold),var(--ember)));box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.card b{display:block;font-size:17.5px;line-height:1.3}
+.card p{color:var(--muted);font-size:13.5px;line-height:1.5;margin-top:3px}
+.arrow{margin-left:auto;flex:none;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:16px;transition:.25s}
+a.card:hover .arrow{background:var(--edge,var(--gold));color:#14100a;transform:rotate(-45deg);border-color:transparent}
+a.hero-card{padding:26px 22px;border-color:rgba(242,182,60,.5);
+  background:linear-gradient(140deg,rgba(242,182,60,.2),rgba(255,92,40,.1) 55%,rgba(255,77,141,.12))}
+a.hero-card b{font-size:23px}
+a.hero-card .badge{width:64px;height:64px;font-size:32px;border-radius:20px}
+.tag{display:inline-block;margin-bottom:8px;padding:4px 10px;border-radius:999px;background:var(--gold);color:#14100a;
+  font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.grid a.card{flex-direction:column;align-items:flex-start;margin:0;padding:20px}
+.grid .arrow{margin:14px 0 0}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat b{font-size:21px}}
+.about{border:1px solid var(--line);border-radius:22px;padding:22px;background:rgba(255,255,255,.03);backdrop-filter:blur(8px);
+  color:var(--muted);font-size:15px;line-height:1.7}
+.about b{color:var(--ink)}
+footer{margin-top:44px;text-align:center;color:#6d675c;font-size:13px}
+footer .big{display:block;font-size:clamp(30px,9vw,46px);font-weight:900;letter-spacing:-.01em;color:transparent;-webkit-text-stroke:1.5px rgba(245,241,232,.35);margin-bottom:12px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.25,1)}
+.reveal.in{opacity:1;transform:none}
+
+
+/* portfolio */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.filters button{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);
+  padding:8px 16px;border-radius:999px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}
+.filters button.on{background:linear-gradient(90deg,var(--gold),var(--ember));color:#14100a;border-color:transparent}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.work{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;
+  text-decoration:none;color:var(--ink);display:block;background:#14141c;transition:transform .3s cubic-bezier(.2,.9,.3,1.3),opacity .3s}
+.work:hover{transform:translateY(-4px) rotate(-.6deg)}
+.work img{width:100%;height:100%;object-fit:contain;background:#f7f3ea;display:block;transition:transform .6s ease}
+.work:hover img{transform:scale(1.07)}
+.work .cap{position:absolute;inset:auto 0 0;padding:34px 16px 14px;
+  background:linear-gradient(transparent,rgba(5,5,10,.88))}
+.work .cap b{display:block;font-size:15.5px}
+.work .cap span{color:#cfc9bb;font-size:12px}
+.work .kind{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:999px;font-size:10.5px;font-weight:900;
+  letter-spacing:.12em;text-transform:uppercase;background:rgba(5,5,10,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25)}
+.work.hide{display:none}
+.tile-art{width:100%;height:100%;display:grid;place-items:center;font-size:74px}
+.batik-art{background:radial-gradient(circle at 25% 25%,#f2b63c 0 8%,transparent 9%),radial-gradient(circle at 75% 75%,#ff5c28 0 8%,transparent 9%),repeating-linear-gradient(45deg,#3a1c5c 0 26px,#4a2475 26px 52px)}
+.film-art{background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(0,0,0,.85) 34px 58px),linear-gradient(160deg,#ffd98a,#ff8c42 45%,#7a2e1d);box-shadow:inset 26px 0 0 rgba(0,0,0,.85),inset -26px 0 0 rgba(0,0,0,.85)}
+.lantern-art{background:radial-gradient(circle at 50% 42%,#ffe9a8 0 12%,#f2b63c 26%,#1a2340 68%)}
+@media(max-width:460px){.gallery{grid-template-columns:1fr 1fr;gap:10px}.work .cap b{font-size:13.5px}}
+/* === WAH LEVEL 3 === */
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+.ghost{position:fixed;right:-30px;top:50%;z-index:0;pointer-events:none;writing-mode:vertical-rl;
+  font-size:19vh;font-weight:900;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1.5px rgba(245,241,232,.07);
+  transform:translateY(-50%);text-transform:uppercase;user-select:none}
+#intro{position:fixed;inset:0;z-index:50;background:#07070c;display:grid;place-items:center;animation:introOut .7s ease 1.05s forwards}
+#intro .logo{width:110px;height:110px;border-radius:32px;display:grid;place-items:center;font-size:56px;font-weight:900;color:#14100a;
+  background:linear-gradient(135deg,var(--gold),var(--ember));box-shadow:0 24px 70px rgba(255,92,40,.55);animation:pop .8s cubic-bezier(.2,1.4,.3,1)}
+#intro .word{position:absolute;margin-top:190px;letter-spacing:.5em;font-size:13px;font-weight:800;text-transform:uppercase;color:var(--muted)}
+@keyframes pop{from{transform:scale(.4) rotate(-14deg);opacity:0}}
+@keyframes introOut{to{transform:translateY(-100%);visibility:hidden}}
+h1 .fill{background:linear-gradient(92deg,var(--gold),var(--ember) 30%,var(--pink) 55%,var(--violet) 80%,var(--gold));
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:220% 0}}
+#rotator{display:inline-block;color:var(--gold);font-weight:800;white-space:nowrap}
+#rotator.flip{animation:flip .45s ease}
+@keyframes flip{0%{transform:translateY(0);opacity:1}45%{transform:translateY(-55%);opacity:0}55%{transform:translateY(55%);opacity:0}100%{transform:translateY(0);opacity:1}}
+.ribbon{margin:34px -34px 6px;transform:rotate(-2.2deg);background:linear-gradient(90deg,var(--gold),var(--ember),var(--pink));
+  color:#14100a;overflow:hidden;white-space:nowrap;padding:10px 0;box-shadow:0 16px 44px rgba(255,92,40,.35)}
+.ribbon .track{display:inline-block;animation:tick 18s linear infinite reverse;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+.ribbon span{margin:0 14px}
+a.card{transform-style:preserve-3d;will-change:transform}
+a.hero-card{position:relative}
+a.hero-card::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 62%);
+  background-size:250% 100%;animation:sweep 3.6s ease-in-out infinite}
+@keyframes sweep{0%{background-position:120% 0}55%,100%{background-position:-120% 0}}
+.spark{position:fixed;z-index:40;pointer-events:none;font-size:13px;color:var(--gold);animation:sparkFly .8s ease-out forwards}
+@keyframes sparkFly{to{transform:translate(var(--dx),var(--dy)) scale(.2) rotate(160deg);opacity:0}}
+.clock{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:800}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0a10}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--gold),var(--ember));border-radius:99px}
+::selection{background:var(--ember);color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="aurora"></div><div class="grain"></div><div class="glow" id="glow"></div>
+<canvas id="stars"></canvas><div class="ghost" id="ghost">Maxinung</div>
+<div id="intro"><div class="logo">M</div><div class="word">Maxinung</div></div>
+<main>
+  <div class="top"><span><span class="dot"></span>Sukoharjo, ID</span><span><span class="clock" id="clock">--:--:--</span> WIB</span></div>
+
+  <section class="hero">
+    <div class="avatar">M</div>
+    <h1><span class="stroke">Max</span><span class="fill">inung</span></h1>
+    <p class="handle">@maxinung</p>
+    <p class="bio">Tiap hari saya bagikan <b>tools &amp; layanan gratis tanpa kartu</b>. Di sela itu saya berkarya: <span id="rotator">desain kaos</span> — semua pintunya ada di halaman ini.</p>
+  </section>
+
+  <div class="ribbon" aria-hidden="true"><div class="track" id="ribbon"></div></div>
+  <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+  <div class="stats">
+    <div class="stat reveal"><b data-count="23">0</b><span>desain kaos live di TeePublic</span></div>
+    <div class="stat reveal"><b data-count="365">0</b><span>hari gratisan AI &amp; API di Threads</span></div>
+    <div class="stat reveal"><b>11.00</b><span>Dracin ID tayang tiap hari, WIB</span></div>
+  </div>
+
+  <h2>Mulai dari sini</h2>
+  <a class="card hero-card reveal" style="--edge:var(--gold)" href="https://www.threads.com/@maxinung">
+    <div class="badge">🎁</div>
+    <div><span class="tag">Gratis · tiap hari</span><b>Gratisan AI &amp; API</b>
+    <p>Tools dan layanan gratis tanpa kartu kredit, saya kurasi dan bagikan di Threads. Tinggal klaim, langsung pakai.</p></div>
+    <div class="arrow">→</div>
+  </a>
+
+
+  <h2>Portofolio desain</h2>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all">Semua</button>
+    <button data-f="kaos">Desain kaos</button>
+    <button data-f="digital">Produk digital</button>
+    <button data-f="vektor">Vektor &amp; animasi</button>
+  </div>
+  <div class="gallery" id="gallery">
+    <a class="work reveal" data-cat="kaos" href="https://www.teepublic.com/user/nolkaluka">
+      <img src="karya/fox.png" alt="Desain kaos rubah vintage minimalis"><span class="kind">Kaos</span>
+      <div class="cap"><b>Let the Path Unfold</b><span>Vintage minimalis · TeePublic</span></div></a>
+    <a class="work reveal" data-cat="kaos" href="https://www.teepublic.com/user/nolkaluka">
+      <img src="karya/moon.png" alt="Desain kaos bulan dan mawar"><span class="kind">Kaos</span>
+      <div class="cap"><b>This Was All for You</b><span>Bulan &amp; mawar · TeePublic</span></div></a>
+    <a class="work reveal" data-cat="digital" href="https://maxinung.gumroad.com/l/ltsvsu">
+      <img style="object-fit:cover" src="karya/batik.jpg" alt="Motif batik mega mendung"><span class="kind">Digital</span>
+      <div class="cap"><b>Batik Heritage</b><span>Paket motif batik · Gumroad</span></div></a>
+    <a class="work reveal" data-cat="digital" href="https://maxinung.gumroad.com/l/ltirfj">
+      <div class="tile-art film-art">🎞️</div><span class="kind">Digital</span>
+      <div class="cap"><b>Warm Film Bundle</b><span>Preset film hangat · Gumroad</span></div></a>
+    <a class="work reveal" data-cat="vektor" href="https://www.teepublic.com/user/nolkaluka">
+      <img style="object-fit:cover" src="karya/ramadan.jpg" alt="Ilustrasi vektor lentera fanous Ramadan"><span class="kind">Vektor</span>
+      <div class="cap"><b>Lentera Fanous</b><span>Ilustrasi vektor seri Ramadan</span></div></a>
+    <a class="work reveal" data-cat="vektor" href="https://www.youtube.com/@LittleLanternID">
+      <img style="object-fit:cover" src="karya/lantern.jpg" alt="Banner channel Little Lantern"><span class="kind">Animasi</span>
+      <div class="cap"><b>Little Lantern</b><span>Cerita animasi · YouTube</span></div></a>
+  </div>
+
+  <h2 id="portofolio-template">Portofolio template</h2>
+  <div class="about reveal" style="margin-bottom:16px">Template yang saya desain sendiri — <b>sosial media, presentasi, dokumen, dan poster</b> — siap disesuaikan untuk usaha dan acara di Indonesia.</div>
+  <div class="gallery">
+    <a class="work reveal" href="https://canva.link/d6nyphytkuwru8h">
+      <img src="portofolio/presentasi-umkm.jpg" alt="Template presentasi bisnis UMKM 6 slide" loading="lazy"><span class="kind">Presentasi</span>
+      <div class="cap"><b>Presentasi Bisnis UMKM</b><span>Slide 16:9 · 6 halaman</span></div></a>
+    <a class="work reveal" href="https://canva.link/ho34t70pk5he6qp">
+      <img src="portofolio/dokumen-a4.jpg" alt="Template resume dan invoice A4" loading="lazy"><span class="kind">Dokumen</span>
+      <div class="cap"><b>Resume + Invoice</b><span>Dokumen bisnis A4 · 2 halaman</span></div></a>
+    <a class="work reveal" href="https://canva.link/ho1xtz36zif3zbx">
+      <img src="portofolio/poster-ramadan.jpg" alt="Poster buka bersama dan kajian Ramadan" loading="lazy"><span class="kind">Poster</span>
+      <div class="cap"><b>Poster Ramadan</b><span>Poster acara A4 · siap cetak</span></div></a>
+    <a class="work reveal" href="https://maxinung.gumroad.com/l/ltsvsu">
+      <img src="portofolio/batik-grid.jpg" alt="Grid 33 motif batik Heritage" loading="lazy"><span class="kind">Katalog</span>
+      <div class="cap"><b>Batik Heritage</b><span>Grid motif batik orisinal</span></div></a>
+    <a class="work reveal" href="#portofolio-template">
+      <img src="portofolio/senja-menu.jpg" alt="Cover carousel menu Senja Coffee" loading="lazy"><span class="kind">Sosmed</span>
+      <div class="cap"><b>Senja Coffee — Menu</b><span>Carousel Instagram kafe</span></div></a>
+    <a class="work reveal" href="#portofolio-template">
+      <img src="portofolio/senja-matcha.jpg" alt="Halaman menu Matcha Latte Senja Coffee" loading="lazy"><span class="kind">Sosmed</span>
+      <div class="cap"><b>Senja Coffee — Matcha Latte</b><span>Halaman menu &amp; harga</span></div></a>
+    <a class="work reveal" href="#portofolio-template">
+      <img src="portofolio/senja-brew.jpg" alt="Cover carousel edukasi kopi Know Your Brew" loading="lazy"><span class="kind">Sosmed</span>
+      <div class="cap"><b>Know Your Brew</b><span>Carousel edukasi kopi</span></div></a>
+    <a class="work reveal" href="#portofolio-template">
+      <img src="portofolio/senja-promo.jpg" alt="Story promo Senja Coffee This Week Only" loading="lazy"><span class="kind">Story</span>
+      <div class="cap"><b>Senja Coffee — Promo</b><span>Story promo mingguan</span></div></a>
+    <a class="work reveal" href="https://maxinung.gumroad.com/l/ltsvsu">
+      <img src="portofolio/kawung.jpg" alt="Motif kawung dalam tiga warna" loading="lazy"><span class="kind">Sosmed</span>
+      <div class="cap"><b>Kawung Colourways</b><span>Pin vertikal · motif orisinal</span></div></a>
+    <a class="work reveal" href="https://www.teepublic.com/user/nolkaluka">
+      <img src="karya/moon.png" alt="Desain line art bulan dan mawar" loading="lazy"><span class="kind">Line art</span>
+      <div class="cap"><b>Moon &amp; Rose</b><span>Line art minimalis</span></div></a>
+  </div>
+
+  <h2>Beli karyaku</h2>
+  <a class="card reveal" style="--edge:var(--ember);--chip:linear-gradient(135deg,#ff5c28,#ff4d8d);--wash:rgba(255,92,40,.18)" href="https://www.teepublic.com/user/nolkaluka">
+    <div class="badge">👕</div>
+    <div><b>TeePublic — NOLKALUKA</b><p>23 desain kaos: vintage minimalis, dark metal, dan lainnya.</p></div>
+    <div class="arrow">→</div>
+  </a>
+  <div class="grid">
+    <a class="card reveal" style="--edge:var(--gold);--wash:rgba(242,182,60,.18)" href="https://maxinung.gumroad.com/l/ltirfj">
+      <div class="badge">🎞️</div>
+      <div><b>Warm Film Bundle</b><p>Preset film hangat buat foto &amp; video, di Gumroad.</p></div>
+      <div class="arrow">→</div>
+    </a>
+    <a class="card reveal" style="--edge:var(--teal);--chip:linear-gradient(135deg,#19d3b4,#0e8f7a);--wash:rgba(25,211,180,.16)" href="https://maxinung.gumroad.com/l/ltsvsu">
+      <div class="badge">🌺</div>
+      <div><b>Batik Heritage</b><p>Paket motif batik digital, di Gumroad.</p></div>
+      <div class="arrow">→</div>
+    </a>
+  </div>
+  <a class="card reveal" style="--edge:var(--violet);--chip:linear-gradient(135deg,#7c5cff,#4a2fd6);--wash:rgba(124,92,255,.18);margin-top:12px" href="https://maxinung.gumroad.com">
+    <div class="badge">🛒</div>
+    <div><b>Semua produk di Gumroad</b><p>Lihat katalog produk digital lainnya.</p></div>
+    <div class="arrow">→</div>
+  </a>
+
+  <h2>Konten</h2>
+  <a class="card reveal" style="--edge:var(--pink);--chip:linear-gradient(135deg,#ff4d8d,#c2185b);--wash:rgba(255,77,141,.16)" href="https://www.facebook.com/profile.php?id=100088277198082">
+    <div class="badge">🎬</div>
+    <div><b>Dracin ID — Facebook</b><p>Drama pendek fantasi &amp; kultivasi, dubbing Indonesia, tayang tiap hari jam 11.00 WIB.</p></div>
+    <div class="arrow">→</div>
+  </a>
+  <a class="card reveal" style="--edge:var(--gold);--wash:rgba(242,182,60,.18)" href="https://www.youtube.com/@LittleLanternID">
+    <div class="badge">🏮</div>
+    <div><b>Little Lantern — YouTube</b><p>Cerita animasi pendek berbahasa Inggris, selalu ada pelajarannya.</p></div>
+    <div class="arrow">→</div>
+  </a>
+
+  <h2>Ikuti saya</h2>
+  <div class="grid">
+    <a class="card reveal" style="--edge:var(--ink)" href="https://www.threads.com/@maxinung">
+      <div class="badge" style="--chip:linear-gradient(135deg,#f5f1e8,#b9b2a4)">🧵</div>
+      <div><b>Threads</b><p>@maxinung</p></div><div class="arrow">→</div>
+    </a>
+    <a class="card reveal" style="--edge:var(--pink);--chip:linear-gradient(135deg,#feda75,#fa7e1e,#d62976,#962fbf);--wash:rgba(214,41,118,.16)" href="https://www.instagram.com/maxinung">
+      <div class="badge">📷</div>
+      <div><b>Instagram</b><p>@maxinung</p></div><div class="arrow">→</div>
+    </a>
+  </div>
+  <a class="card reveal" style="--edge:var(--ink);--chip:linear-gradient(135deg,#3a3a44,#101014);margin-top:12px" href="https://x.com/maxinung">
+    <div class="badge">𝕏</div>
+    <div><b>X</b><p>@maxinung — gratisan juga dibagikan di sini, versi Inggris.</p></div>
+    <div class="arrow">→</div>
+  </a>
+
+  <h2>Tentang</h2>
+  <div class="about reveal"><b>Maxinung</b> — IT support dari Sukoharjo, Indonesia. Di luar kerjaan IT, saya membangun <b>Max Studio</b>: studio kecil berisi tim AI yang membantu produksi desain, produk digital, dan konten. Halaman ini rumahnya semua itu.</div>
+
+  <footer><span class="big">MAXINUNG.CV</span>© 2026 Maxinung · Dibuat di Sukoharjo</footer>
+</main>
+<script>
+const words=["Gratisan AI","Tanpa Kartu","Desain Kaos","Produk Digital","Dracin ID","Little Lantern","Max Studio"];
+const seq=words.map(w=>`<span>${w}</span><span class="s">✦</span>`).join("");
+document.getElementById("track").innerHTML=seq+seq;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.05});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const glow=document.getElementById("glow");
+addEventListener("pointermove",e=>{
+  glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px";
+  const c=e.target.closest("a.card");
+  if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");c.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%")}
+},{passive:true});
+
+// ribbon
+const rseq=words.map(w=>`<span>${w}</span><span>✦</span>`).join("");
+document.getElementById("ribbon").innerHTML=rseq+rseq;
+// rotating word
+const rot=["desain kaos","produk digital","drama pendek","animasi","preset film","motif batik"];
+let ri=0;const rotEl=document.getElementById("rotator");
+setInterval(()=>{rotEl.classList.remove("flip");void rotEl.offsetWidth;rotEl.classList.add("flip");
+  setTimeout(()=>{ri=(ri+1)%rot.length;rotEl.textContent=rot[ri]},200)},2400);
+// live WIB clock
+const clock=document.getElementById("clock");
+const tickClock=()=>clock.textContent=new Date().toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta",hour12:false});
+tickClock();setInterval(tickClock,1000);
+// count-up
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const end=+e.target.dataset.count,t0=performance.now();
+  const step=t=>{const k=Math.min(1,(t-t0)/1300);e.target.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step)}),{threshold:.4});
+document.querySelectorAll("[data-count]").forEach(el=>cio.observe(el));
+// starfield canvas
+const cv=document.getElementById("stars"),cx=cv.getContext("2d");let W,H,pts=[];
+const resize=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;
+  pts=Array.from({length:Math.min(110,W/9)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.7+.4,v:Math.random()*.35+.08,h:[45,20,265,168][Math.random()*4|0]}))};
+resize();addEventListener("resize",resize);
+(function draw(){cx.clearRect(0,0,W,H);
+  for(const p of pts){p.y-=p.v;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}
+    cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle=`hsla(${p.h},95%,72%,.75)`;cx.shadowColor=`hsl(${p.h},95%,65%)`;cx.shadowBlur=8;cx.fill()}
+  requestAnimationFrame(draw)})();
+// ghost parallax
+const ghost=document.getElementById("ghost");
+addEventListener("scroll",()=>{ghost.style.transform=`translateY(calc(-50% - ${scrollY*.12}px))`},{passive:true});
+// 3D tilt + sparkles
+let lastSpark=0;
+addEventListener("pointermove",e=>{
+  const c=e.target.closest("a.card");
+  document.querySelectorAll("a.card").forEach(el=>{if(el!==c)el.style.transform=""});
+  if(c&&matchMedia("(hover:hover)").matches){const r=c.getBoundingClientRect();
+    const rx=((e.clientY-r.top)/r.height-.5)*-7,ry=((e.clientX-r.left)/r.width-.5)*7;
+    c.style.transform=`perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-3px) scale(1.015)`}
+  const now=performance.now();
+  if(now-lastSpark>90){lastSpark=now;const sp=document.createElement("div");sp.className="spark";sp.textContent="✦";
+    sp.style.left=e.clientX+"px";sp.style.top=e.clientY+"px";
+    sp.style.setProperty("--dx",(Math.random()*70-35)+"px");sp.style.setProperty("--dy",(-30-Math.random()*50)+"px");
+    document.body.appendChild(sp);setTimeout(()=>sp.remove(),820)}
+},{passive:true});
+
+// portfolio filter
+document.getElementById("filters").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  document.querySelectorAll("#filters button").forEach(x=>x.classList.toggle("on",x===b));
+  document.querySelectorAll("#gallery .work").forEach(w=>{
+    w.classList.toggle("hide",b.dataset.f!=="all"&&w.dataset.cat!==b.dataset.f)});
+});
+</script>
+</body>
+</html>
