@@ -1,382 +1,599 @@
-<!doctype html>
-<html lang="id">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MAXINUNG — maxinung.cv</title>
-<meta name="description" content="Semua link Maxinung dalam satu tempat: info gratisan AI/API, toko desain, produk digital, dan konten.">
-<meta property="og:title" content="MAXINUNG — maxinung.cv">
-<meta property="og:description" content="Gratisan AI/API tiap hari, produk digital, desain kaos, drama & animasi. Semua dalam satu tempat.">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>maxinung — Brand Identity Designer</title>
+<meta name="description" content="Brand identity designer from Sukoharjo, Indonesia. Identity systems, social content, print — plus daily free AI/API finds, templates, and digital products.">
+<meta property="og:title" content="maxinung — Brand Identity Designer">
+<meta property="og:description" content="Brands with a pulse. Not just a logo file.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maxinung.cv/">
 <meta property="og:image" content="https://maxinung.cv/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://maxinung.cv/og.png">
-<meta name="theme-color" content="#07070c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f2b63c'/%3E%3Cstop offset='1' stop-color='%23ff5c28'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='26' fill='url(%23g)'/%3E%3Ctext x='50' y='72' font-family='Arial,sans-serif' font-size='62' font-weight='900' text-anchor='middle' fill='%2314100a'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23F2A93B'/%3E%3Ctext x='50' y='70' font-size='58' font-family='sans-serif' font-weight='900' text-anchor='middle' fill='%2314100a'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Fraunces:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#07070c; --ink:#f5f1e8; --muted:#a49e92; --line:rgba(245,241,232,.12);
-  --gold:#f2b63c; --ember:#ff5c28; --violet:#7c5cff; --teal:#19d3b4; --pink:#ff4d8d;
+  --void:#0A0A0C; --char:#111318;
+  --indigo:#1B2A63; --steel:#4A6FA5; --amber:#F2A93B; --coral:#FF7A50;
+  --ice:#E8EFF8; --ice-70:rgba(232,239,248,.75); --ice-60:rgba(232,239,248,.6);
+  --ice-45:rgba(232,239,248,.45); --ice-40:rgba(232,239,248,.4); --ice-25:rgba(232,239,248,.25);
+  --border:rgba(232,239,248,.1);
+  --sans:'Bricolage Grotesque',sans-serif; --serif:'Fraunces',serif; --mono:'JetBrains Mono',monospace;
 }
-*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;min-height:100vh}
-/* aurora background */
-.aurora{position:fixed;inset:-20%;z-index:-2;filter:blur(70px);opacity:.55;pointer-events:none;
-  background:
-    radial-gradient(38% 32% at 18% 12%,rgba(255,92,40,.55),transparent 70%),
-    radial-gradient(34% 30% at 85% 8%,rgba(124,92,255,.6),transparent 70%),
-    radial-gradient(40% 34% at 78% 88%,rgba(25,211,180,.4),transparent 70%),
-    radial-gradient(36% 30% at 10% 92%,rgba(242,182,60,.45),transparent 70%);
-  animation:drift 22s ease-in-out infinite alternate}
-@keyframes drift{from{transform:rotate(0) scale(1)}to{transform:rotate(6deg) scale(1.12) translate(2%,-2%)}}
-.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E")}
-.glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;
-  background:radial-gradient(circle,rgba(242,182,60,.14),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
-main{position:relative;z-index:1;width:min(600px,100%);margin:0 auto;padding:56px 20px 44px}
-/* hero */
-.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-.top .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-right:8px;box-shadow:0 0 12px var(--teal);animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.35}}
-.hero{margin-top:44px;text-align:left}
-.avatar{width:92px;height:92px;border-radius:28px;position:relative;display:grid;place-items:center;
-  font-size:44px;font-weight:900;color:#14100a;background:linear-gradient(135deg,var(--gold),var(--ember));
-  box-shadow:0 18px 50px rgba(255,92,40,.4);transform:rotate(-4deg)}
-.avatar::after{content:"";position:absolute;inset:-7px;border-radius:34px;border:1.5px dashed rgba(242,182,60,.55);animation:spin 26s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-h1{margin-top:30px;font-size:clamp(52px,14vw,88px);line-height:.92;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
-h1 .stroke{display:block;color:transparent;-webkit-text-stroke:2px var(--ink)}
-h1 .fill{display:block;background:linear-gradient(92deg,var(--gold),var(--ember) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
-.handle{margin-top:14px;font-size:17px;font-weight:700;color:var(--gold)}
-.bio{margin-top:10px;color:var(--muted);font-size:16px;line-height:1.65;max-width:480px}
-.bio b{color:var(--ink)}
-/* ticker */
-.ticker{margin:36px 0 0;border-radius:0;border-block:1px solid var(--line);padding:11px 0;overflow:hidden;white-space:nowrap;
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.ticker .track{display:inline-block;animation:tick 26s linear infinite;font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-.ticker span{margin:0 14px}.ticker .s{color:var(--gold)}
-@keyframes tick{to{transform:translateX(-50%)}}
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
-.stat{border:1px solid var(--line);border-radius:18px;padding:16px 14px;background:rgba(255,255,255,.03);backdrop-filter:blur(8px)}
-.stat b{display:block;font-size:26px;font-weight:900}
-.stat span{display:block;margin-top:3px;color:var(--muted);font-size:12px;line-height:1.4}
-/* sections & cards */
-h2{margin:40px 2px 14px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
-h2::after{content:"";flex:1;height:1px;background:var(--line)}
-a.card{position:relative;display:flex;align-items:center;gap:16px;padding:20px;margin-bottom:12px;border-radius:22px;
-  color:var(--ink);text-decoration:none;border:1px solid var(--line);overflow:hidden;
-  background:linear-gradient(150deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
-  backdrop-filter:blur(10px);transition:transform .25s cubic-bezier(.2,.9,.3,1.4),border-color .25s}
-a.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 180px at var(--mx,50%) var(--my,50%),var(--wash,rgba(242,182,60,.16)),transparent 70%);opacity:0;transition:opacity .25s}
-a.card:hover,a.card:focus-visible{transform:translateY(-3px) scale(1.012);border-color:var(--edge,var(--gold));outline:none}
-a.card:hover::before{opacity:1}
-.badge{flex:none;width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:26px;
-  background:var(--chip,linear-gradient(135deg,var(--gold),var(--ember)));box-shadow:0 10px 26px rgba(0,0,0,.45)}
-.card b{display:block;font-size:17.5px;line-height:1.3}
-.card p{color:var(--muted);font-size:13.5px;line-height:1.5;margin-top:3px}
-.arrow{margin-left:auto;flex:none;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:16px;transition:.25s}
-a.card:hover .arrow{background:var(--edge,var(--gold));color:#14100a;transform:rotate(-45deg);border-color:transparent}
-a.hero-card{padding:26px 22px;border-color:rgba(242,182,60,.5);
-  background:linear-gradient(140deg,rgba(242,182,60,.2),rgba(255,92,40,.1) 55%,rgba(255,77,141,.12))}
-a.hero-card b{font-size:23px}
-a.hero-card .badge{width:64px;height:64px;font-size:32px;border-radius:20px}
-.tag{display:inline-block;margin-bottom:8px;padding:4px 10px;border-radius:999px;background:var(--gold);color:#14100a;
-  font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-.grid a.card{flex-direction:column;align-items:flex-start;margin:0;padding:20px}
-.grid .arrow{margin:14px 0 0}
-@media(max-width:460px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat b{font-size:21px}}
-.about{border:1px solid var(--line);border-radius:22px;padding:22px;background:rgba(255,255,255,.03);backdrop-filter:blur(8px);
-  color:var(--muted);font-size:15px;line-height:1.7}
-.about b{color:var(--ink)}
-footer{margin-top:44px;text-align:center;color:#6d675c;font-size:13px}
-footer .big{display:block;font-size:clamp(30px,9vw,46px);font-weight:900;letter-spacing:-.01em;color:transparent;-webkit-text-stroke:1.5px rgba(245,241,232,.35);margin-bottom:12px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.25,1)}
-.reveal.in{opacity:1;transform:none}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--char);color:var(--ice);font-family:var(--sans);line-height:1.6;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);}
+a{color:inherit;text-decoration:none;}
+.si{max-width:1100px;margin:0 auto;padding:0 6vw;}
+.s{padding:100px 0;}
+.label{font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin-bottom:16px;}
+h2.stitle{font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;}
+h2.stitle em{font-family:var(--serif);font-style:italic;font-weight:600;}
 
+/* NAV */
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  padding:18px 6vw;border-bottom:1px solid transparent;transition:background .3s,border-color .3s;}
+nav.solid{background:rgba(10,10,12,.85);backdrop-filter:blur(16px);border-bottom-color:var(--border);}
+.logo{font-weight:800;font-size:1rem;letter-spacing:-.02em;}
+.logo b{color:var(--coral);}
+.navlinks{display:flex;gap:32px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ice-40);}
+.navlinks a:hover{color:var(--ice);}
+.langtog{font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;color:var(--ice-40);
+  border:1px solid var(--border);border-radius:20px;padding:5px 12px;}
+@media(max-width:760px){nav{padding:14px 5vw;}.navlinks{gap:16px;font-size:.62rem;}}
 
-/* portfolio */
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.filters button{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);
-  padding:8px 16px;border-radius:999px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}
-.filters button.on{background:linear-gradient(90deg,var(--gold),var(--ember));color:#14100a;border-color:transparent}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.work{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;
-  text-decoration:none;color:var(--ink);display:block;background:#14141c;transition:transform .3s cubic-bezier(.2,.9,.3,1.3),opacity .3s}
-.work:hover{transform:translateY(-4px) rotate(-.6deg)}
-.work img{width:100%;height:100%;object-fit:contain;background:#f7f3ea;display:block;transition:transform .6s ease}
-.work:hover img{transform:scale(1.07)}
-.work .cap{position:absolute;inset:auto 0 0;padding:34px 16px 14px;
-  background:linear-gradient(transparent,rgba(5,5,10,.88))}
-.work .cap b{display:block;font-size:15.5px}
-.work .cap span{color:#cfc9bb;font-size:12px}
-.work .kind{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:999px;font-size:10.5px;font-weight:900;
-  letter-spacing:.12em;text-transform:uppercase;background:rgba(5,5,10,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25)}
-.work.hide{display:none}
-.tile-art{width:100%;height:100%;display:grid;place-items:center;font-size:74px}
-.batik-art{background:radial-gradient(circle at 25% 25%,#f2b63c 0 8%,transparent 9%),radial-gradient(circle at 75% 75%,#ff5c28 0 8%,transparent 9%),repeating-linear-gradient(45deg,#3a1c5c 0 26px,#4a2475 26px 52px)}
-.film-art{background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(0,0,0,.85) 34px 58px),linear-gradient(160deg,#ffd98a,#ff8c42 45%,#7a2e1d);box-shadow:inset 26px 0 0 rgba(0,0,0,.85),inset -26px 0 0 rgba(0,0,0,.85)}
-.lantern-art{background:radial-gradient(circle at 50% 42%,#ffe9a8 0 12%,#f2b63c 26%,#1a2340 68%)}
-@media(max-width:460px){.gallery{grid-template-columns:1fr 1fr;gap:10px}.work .cap b{font-size:13.5px}}
-/* === WAH LEVEL 3 === */
-#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
-.ghost{position:fixed;right:-30px;top:50%;z-index:0;pointer-events:none;writing-mode:vertical-rl;
-  font-size:19vh;font-weight:900;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1.5px rgba(245,241,232,.07);
-  transform:translateY(-50%);text-transform:uppercase;user-select:none}
-#intro{position:fixed;inset:0;z-index:50;background:#07070c;display:grid;place-items:center;animation:introOut .7s ease 1.05s forwards}
-#intro .logo{width:110px;height:110px;border-radius:32px;display:grid;place-items:center;font-size:56px;font-weight:900;color:#14100a;
-  background:linear-gradient(135deg,var(--gold),var(--ember));box-shadow:0 24px 70px rgba(255,92,40,.55);animation:pop .8s cubic-bezier(.2,1.4,.3,1)}
-#intro .word{position:absolute;margin-top:190px;letter-spacing:.5em;font-size:13px;font-weight:800;text-transform:uppercase;color:var(--muted)}
-@keyframes pop{from{transform:scale(.4) rotate(-14deg);opacity:0}}
-@keyframes introOut{to{transform:translateY(-100%);visibility:hidden}}
-h1 .fill{background:linear-gradient(92deg,var(--gold),var(--ember) 30%,var(--pink) 55%,var(--violet) 80%,var(--gold));
-  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;animation:shine 5s linear infinite}
-@keyframes shine{to{background-position:220% 0}}
-#rotator{display:inline-block;color:var(--gold);font-weight:800;white-space:nowrap}
-#rotator.flip{animation:flip .45s ease}
-@keyframes flip{0%{transform:translateY(0);opacity:1}45%{transform:translateY(-55%);opacity:0}55%{transform:translateY(55%);opacity:0}100%{transform:translateY(0);opacity:1}}
-.ribbon{margin:34px -34px 6px;transform:rotate(-2.2deg);background:linear-gradient(90deg,var(--gold),var(--ember),var(--pink));
-  color:#14100a;overflow:hidden;white-space:nowrap;padding:10px 0;box-shadow:0 16px 44px rgba(255,92,40,.35)}
-.ribbon .track{display:inline-block;animation:tick 18s linear infinite reverse;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
-.ribbon span{margin:0 14px}
-a.card{transform-style:preserve-3d;will-change:transform}
-a.hero-card{position:relative}
-a.hero-card::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 62%);
-  background-size:250% 100%;animation:sweep 3.6s ease-in-out infinite}
-@keyframes sweep{0%{background-position:120% 0}55%,100%{background-position:-120% 0}}
-.spark{position:fixed;z-index:40;pointer-events:none;font-size:13px;color:var(--gold);animation:sparkFly .8s ease-out forwards}
-@keyframes sparkFly{to{transform:translate(var(--dx),var(--dy)) scale(.2) rotate(160deg);opacity:0}}
-.clock{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:800}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0a10}
-::-webkit-scrollbar-thumb{background:linear-gradient(var(--gold),var(--ember));border-radius:99px}
-::selection{background:var(--ember);color:#fff}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+/* HERO */
+#hero{position:relative;min-height:clamp(560px,82vh,760px);display:grid;grid-template-columns:1.15fr .85fr;
+  gap:40px;align-items:center;padding:60px 6vw;overflow:hidden;}
+@media(max-width:900px){#hero{grid-template-columns:1fr;padding:50px 6vw 70px;min-height:auto;}}
+@media(min-width:1200px){.s{padding:72px 0;}#cta{padding:96px 6vw;}}
+.glowbg{position:fixed;inset:0;z-index:-1;
+  background:radial-gradient(900px 500px at 15% -10%, rgba(27,42,99,.5), transparent 60%),
+             radial-gradient(700px 500px at 100% 90%, rgba(74,111,165,.25), transparent 60%),
+             radial-gradient(400px 300px at 70% 15%, rgba(242,169,59,.09), transparent 70%),
+             var(--void);}
+.coord{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:var(--steel);
+  display:flex;align-items:center;gap:8px;margin-bottom:22px;}
+.coord::before{content:'';width:16px;height:1px;background:var(--steel);}
+.avail{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:20px;
+  background:rgba(255,255,255,.05);backdrop-filter:blur(10px);border:1px solid var(--border);
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ice-60);margin-bottom:30px;width:fit-content;}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--coral);animation:p 2.2s ease infinite;}
+@keyframes p{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.4;transform:scale(1.5);}}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin-bottom:22px;}
+h1 em{display:block;font-family:var(--serif);font-style:italic;font-weight:600;color:var(--amber);font-size:.82em;}
+.lede{font-size:.95rem;color:var(--ice-60);max-width:400px;margin-bottom:36px;}
+.btns{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-p{padding:13px 26px;border-radius:8px;font-weight:700;font-size:.8rem;
+  background:linear-gradient(100deg,var(--indigo),var(--steel));border:1px solid rgba(255,255,255,.14);
+  transition:transform .15s,box-shadow .2s;}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(27,42,99,.5);}
+.btn-g{padding:13px 22px;border-radius:8px;font-size:.8rem;font-weight:600;color:var(--ice-60);
+  border:1px solid var(--border);transition:color .2s,border-color .2s;}
+.btn-g:hover{color:var(--ice);border-color:var(--ice-25);}
+.panel{padding:34px 30px;border-radius:18px;background:rgba(255,255,255,.09);
+  backdrop-filter:blur(26px) saturate(180%);-webkit-backdrop-filter:blur(26px) saturate(180%);
+  border:1px solid rgba(255,255,255,.18);border-top-color:rgba(255,255,255,.35);
+  box-shadow:0 20px 50px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.15);}
+.panel-h{font-family:var(--mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-bottom:20px;}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:26px;}
+.stat b{display:block;font-size:2rem;font-weight:800;letter-spacing:-.02em;}
+.stat span{font-family:var(--mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ice-40);}
+.tags{display:flex;flex-wrap:wrap;gap:6px;}
+.tag{font-family:var(--mono);font-size:.56rem;letter-spacing:.06em;padding:5px 10px;border-radius:20px;border:1px solid var(--border);color:var(--ice-60);}
+.ticker{border-top:1px solid var(--border);overflow:hidden;padding:14px 0;white-space:nowrap;}
+.ticker span{font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(232,239,248,.2);padding:0 30px;display:inline-block;}
+.ticker div{display:inline-block;animation:tick 30s linear infinite;}
+@keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ABOUT */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;}
+@media(max-width:900px){.grid2{grid-template-columns:1fr;gap:44px;}}
+.bio p{font-size:.92rem;color:var(--ice-60);line-height:1.9;margin-bottom:18px;}
+.bio .quip{color:var(--coral);font-weight:600;}
+.howistack{margin-top:32px;display:flex;flex-direction:column;gap:10px;}
+.howi{display:flex;gap:10px;font-size:.82rem;color:var(--ice-60);}
+.howi b{color:var(--ice);font-weight:700;min-width:110px;font-size:.72rem;letter-spacing:.02em;font-family:var(--mono);text-transform:uppercase;}
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+@media(max-width:520px){.exp{grid-template-columns:1fr;}}
+.ec{padding:24px 20px;border-radius:14px;background:rgba(255,255,255,.08);
+  backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);
+  border:1px solid rgba(255,255,255,.16);border-top-color:rgba(255,255,255,.3);
+  box-shadow:0 14px 34px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.12);
+  transition:transform .2s,box-shadow .2s;}
+.ec:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.15);}
+.ec .ic{font-size:1.2rem;margin-bottom:14px;display:block;}
+.ec h3{font-size:.92rem;font-weight:700;margin-bottom:8px;}
+.ec p{font-size:.76rem;color:var(--ice-40);line-height:1.7;}
+
+/* WORKS */
+.wgrid8{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:52px;}
+.tile{position:relative;overflow:hidden;border-radius:16px;padding:28px 26px;cursor:pointer;
+  border:1px solid rgba(255,255,255,.09);display:flex;flex-direction:column;justify-content:flex-end;
+  min-height:190px;transition:transform .25s ease,border-color .25s;}
+.tile:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.22);}
+.tile.wide{grid-column:span 2;min-height:230px;}
+@media(max-width:680px){.wgrid8{grid-template-columns:1fr;}.tile.wide{grid-column:span 1;}}
+.tile .cat{position:relative;z-index:1;font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;
+  text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:10px;}
+.tile .tname{position:relative;z-index:1;line-height:1;margin-bottom:10px;}
+.tile .blurb{position:relative;z-index:1;font-size:.78rem;color:rgba(255,255,255,.8);max-width:420px;line-height:1.6;}
+
+/* CLIENTS */
+.crow{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 40px;padding:36px 0;
+  border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.cname{font-weight:700;font-size:.86rem;letter-spacing:.02em;text-transform:uppercase;
+  color:rgba(232,239,248,.28);transition:color .25s;}
+.cname:hover{color:var(--amber);}
+
+/* CONTACT */
+.grid3{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start;}
+@media(max-width:880px){.grid3{grid-template-columns:1fr;gap:40px;}}
+.info{display:flex;flex-direction:column;gap:18px;margin-bottom:24px;}
+.irow b{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-bottom:4px;}
+.irow span,.irow a{font-size:.9rem;font-weight:600;}
+.irow a:hover{color:var(--amber);}
+.soc{display:flex;gap:8px;margin-top:6px;}
+.sl{width:36px;height:36px;border-radius:9px;border:1px solid var(--border);display:flex;align-items:center;
+  justify-content:center;font-family:var(--mono);font-size:.6rem;color:var(--ice-40);transition:all .2s;}
+.sl:hover{border-color:var(--steel);color:var(--ice);background:rgba(74,111,165,.12);}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.ff{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;}
+.ff.full{grid-column:span 2;}
+@media(max-width:520px){.fr{grid-template-columns:1fr;}.ff.full{grid-column:span 1;}}
+.ff label{font-family:var(--mono);font-size:.54rem;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);}
+.ff input,.ff select,.ff textarea{background:rgba(255,255,255,.04);border:1px solid var(--border);
+  border-radius:8px;padding:11px 12px;color:var(--ice);font-family:var(--sans);font-size:.84rem;
+  outline:none;resize:none;width:100%;transition:border-color .2s;}
+.ff input:focus,.ff select:focus,.ff textarea:focus{border-color:var(--steel);}
+.ff select option{background:var(--char);}
+.ff textarea{min-height:90px;}
+.submit{width:100%;padding:14px;border-radius:9px;font-weight:700;font-size:.82rem;
+  background:linear-gradient(100deg,var(--indigo),var(--steel));border:1px solid rgba(255,255,255,.14);
+  color:var(--ice);transition:transform .15s,box-shadow .2s;}
+.submit:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(27,42,99,.5);}
+.note{text-align:center;font-family:var(--mono);font-size:.56rem;letter-spacing:.06em;color:var(--ice-40);margin-top:12px;}
+
+/* CTA */
+#cta{position:relative;padding:130px 6vw;text-align:center;overflow:hidden;}
+.cta-glow{position:absolute;width:800px;height:400px;left:50%;top:50%;transform:translate(-50%,-50%);
+  background:radial-gradient(ellipse,rgba(27,42,99,.5),transparent 70%);filter:blur(60px);pointer-events:none;}
+.cta-t{position:relative;z-index:1;font-size:clamp(2rem,5.5vw,4.4rem);font-weight:800;letter-spacing:-.035em;line-height:.98;margin-bottom:18px;}
+.cta-t em{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--amber);}
+.cta-sub{position:relative;z-index:1;font-size:.88rem;color:var(--ice-60);max-width:360px;margin:0 auto 38px;}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:56px 6vw 32px;}
+.foot-g{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px;}
+@media(max-width:760px){.foot-g{grid-template-columns:1fr 1fr;}}
+.fbrand .fl{font-weight:800;font-size:1.05rem;letter-spacing:-.02em;margin-bottom:10px;}
+.fbrand .fl b{color:var(--coral);}
+.fbrand p{font-size:.78rem;color:var(--ice-40);max-width:230px;}
+.fcol h4{font-family:var(--mono);font-size:.54rem;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-bottom:14px;}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.fcol li a{font-size:.78rem;color:var(--ice-40);}
+.fcol li a:hover{color:var(--ice);}
+.fbottom{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:10px;border-top:1px solid var(--border);padding-top:22px;}
+.fcopy,.fmade{font-family:var(--mono);font-size:.54rem;letter-spacing:.08em;color:var(--ice-25);}
+
+/* CASE STUDY MODAL */
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(6px);z-index:200;
+  display:flex;align-items:flex-start;justify-content:center;padding:40px 16px 60px;overflow-y:auto;
+  opacity:0;pointer-events:none;transition:opacity .3s;}
+.backdrop.open{opacity:1;pointer-events:all;}
+.modal{width:100%;max-width:760px;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.1);
+  box-shadow:0 30px 80px rgba(0,0,0,.5);background:var(--void);}
+.banner{position:relative;padding:44px 34px 30px;}
+.close{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;display:flex;
+  align-items:center;justify-content:center;font-size:14px;cursor:pointer;}
+.m-cat{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:10px;}
+.m-title{font-size:2rem;font-weight:800;letter-spacing:-.02em;}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(110px,auto);grid-auto-flow:dense;gap:10px;padding:22px;}
+.cell{border-radius:14px;padding:18px;background:rgba(255,255,255,.08);backdrop-filter:blur(24px) saturate(180%);
+  -webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid rgba(255,255,255,.16);
+  border-top-color:rgba(255,255,255,.32);box-shadow:0 12px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.12);}
+.cell h4{font-family:var(--mono);font-size:.54rem;letter-spacing:.12em;text-transform:uppercase;color:var(--steel);margin-bottom:10px;}
+.cell p{font-size:.8rem;color:var(--ice-70);line-height:1.65;}
+.hero-cell{grid-column:span 4;grid-row:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:8px;border:1px dashed rgba(255,255,255,.25);background:rgba(255,255,255,.03);}
+.hero-cell .ph-icon{font-size:1.4rem;opacity:.5;}
+.hero-cell p{color:var(--ice-45);font-size:.72rem;text-align:center;max-width:340px;}
+.brief-cell{grid-column:span 2;grid-row:span 2;}
+.pal-cell{grid-column:span 2;}
+.palrow{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;}
+.palcard{border-radius:10px;padding:6px;cursor:pointer;display:flex;flex-direction:column;height:100%;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-top-color:rgba(255,255,255,.3);
+  transition:transform .15s ease;}
+.palcard:hover{transform:translateY(-3px);}
+.palcard .sw{aspect-ratio:1/1;border-radius:6px;margin-bottom:6px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15);}
+.palcard .cname{font-size:.56rem;font-weight:700;line-height:1.2;}
+.palcard .chex{margin-top:auto;padding-top:4px;font-family:var(--mono);font-size:.5rem;color:var(--ice-45);}
+.type-cell{grid-column:span 1;}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(10px);
+  background:var(--indigo);border:1px solid rgba(255,255,255,.2);padding:8px 16px;border-radius:20px;
+  font-family:var(--mono);font-size:.68rem;opacity:0;transition:opacity .25s,transform .25s;
+  pointer-events:none;z-index:300;}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+.type-cell .f1{font-weight:700;font-size:.95rem;}
+.type-cell .f2{font-family:var(--mono);font-size:.7rem;color:var(--ice-45);margin-top:4px;}
+.tools-cell{grid-column:span 1;}
+.tools-cell span{display:block;font-family:var(--mono);font-size:.66rem;color:var(--ice-70);margin-bottom:3px;}
+.quote-cell{grid-column:span 4;}
+.quote-cell p{font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.05rem;line-height:1.5;}
+.wild-cell{grid-column:span 4;height:auto;padding-bottom:20px;}
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:100px;grid-auto-flow:dense;gap:8px;margin-top:10px;}
+.witem{position:relative;border:1px dashed rgba(255,255,255,.2);border-radius:10px;overflow:hidden;
+  display:flex;align-items:flex-end;background:rgba(255,255,255,.03);}
+.witem.big{grid-column:span 2;grid-row:span 2;}
+.witem.wide{grid-column:span 2;}
+.witem .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.3rem;opacity:.35;}
+.witem .cap{position:relative;z-index:1;font-size:.66rem;color:var(--ice-70);padding:8px 10px;
+  background:linear-gradient(transparent,rgba(0,0,0,.65));width:100%;}
+@media(max-width:680px){.wgrid{grid-template-columns:repeat(2,1fr);}}
+.modalnav{display:flex;align-items:center;justify-content:space-between;padding:18px 26px 26px;}
+.navbtn{display:flex;align-items:center;gap:6px;padding:9px 16px;border-radius:8px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:var(--ice-70);
+  font-size:.76rem;font-weight:600;cursor:pointer;transition:background .2s,color .2s;}
+.navbtn:hover{background:rgba(255,255,255,.12);color:var(--ice);}
+.navcount{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--ice-40);}
+
+/* MOBILE FIXES — kept last so they win the cascade over the cell rules above */
+body{overflow-x:clip;}
+@media(max-width:680px){
+  .backdrop{padding:14px 10px 40px;}
+  .banner{padding:38px 22px 22px;}
+  .m-title{font-size:1.6rem;}
+  .bento{grid-template-columns:repeat(2,1fr);padding:14px;gap:8px;}
+  .hero-cell,.brief-cell,.pal-cell,.quote-cell,.wild-cell{grid-column:1 / -1;}
+  .hero-cell{grid-row:auto;min-height:130px;}
+  .brief-cell{grid-row:auto;}
+  .type-cell,.tools-cell{grid-column:span 1;}
+  .palrow{grid-template-columns:repeat(2,1fr);gap:8px;}
+  .palcard .cname{font-size:.7rem;}
+  .palcard .chex{font-size:.6rem;}
+  .modalnav{padding:14px 16px 20px;}
+  .fbrand{grid-column:1 / -1;}
+  .fbrand p{max-width:none;}
+  .howi{flex-direction:column;gap:2px;}
+  .howi b{min-width:0;}
+}
+
+/* templates + freebies (merged) */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:36px}
+.tcard{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--border);aspect-ratio:4/5;display:block;background:#14141c;transition:transform .3s}
+.tcard:hover{transform:translateY(-4px)}
+.tcard img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.tcard:hover img{transform:scale(1.06)}
+.tcard .kind{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:999px;font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(5,5,10,.55);border:1px solid rgba(255,255,255,.25);color:#fff}
+.tcard .cap{position:absolute;inset:auto 0 0;padding:36px 16px 14px;background:linear-gradient(transparent,rgba(5,5,10,.9));color:#fff}
+.tcard .cap b{display:block;font-size:1rem}.tcard .cap span{color:rgba(255,255,255,.72);font-size:.78rem}
+.free-hero{display:block;border:1px solid rgba(242,169,59,.5);border-radius:24px;padding:34px;margin-top:36px;
+ background:linear-gradient(140deg,rgba(242,169,59,.18),rgba(255,122,80,.08) 60%,transparent);transition:transform .3s}
+.free-hero:hover{transform:translateY(-3px)}
+.free-hero b{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.02em}
+.free-hero p{color:var(--ice-60);margin-top:8px;max-width:560px}
+.linkrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
+.lcard{border:1px solid var(--border);border-radius:20px;padding:22px;display:block;background:rgba(255,255,255,.025);transition:.25s}
+.lcard:hover{border-color:var(--amber);transform:translateY(-3px)}
+.lcard b{display:block;font-size:1.02rem}.lcard span{color:var(--ice-60);font-size:.85rem}
 </style>
 </head>
 <body>
-<div class="aurora"></div><div class="grain"></div><div class="glow" id="glow"></div>
-<canvas id="stars"></canvas><div class="ghost" id="ghost">Maxinung</div>
-<div id="intro"><div class="logo">M</div><div class="word">Maxinung</div></div>
-<main>
-  <div class="top"><span><span class="dot"></span>Sukoharjo, ID</span><span><span class="clock" id="clock">--:--:--</span> WIB</span></div>
+<div class="glowbg"></div>
 
-  <section class="hero">
-    <div class="avatar">M</div>
-    <h1><span class="stroke">Max</span><span class="fill">inung</span></h1>
-    <p class="handle">@maxinung</p>
-    <p class="bio">Tiap hari saya bagikan <b>tools &amp; layanan gratis tanpa kartu</b>. Di sela itu saya berkarya: <span id="rotator">desain kaos</span> — semua pintunya ada di halaman ini.</p>
-  </section>
+<nav id="nav">
+  <a href="#hero" class="logo">maxi<b>.</b>nung</a>
+  <div class="navlinks"><a href="#about">About</a><a href="#works">Work</a><a href="#portofolio-template">Templates</a><a href="#freebies">Freebies</a><a href="#contact">Contact</a></div>
+</nav>
 
-  <div class="ribbon" aria-hidden="true"><div class="track" id="ribbon"></div></div>
-  <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
-
-  <div class="stats">
-    <div class="stat reveal"><b data-count="23">0</b><span>desain kaos live di TeePublic</span></div>
-    <div class="stat reveal"><b data-count="365">0</b><span>hari gratisan AI &amp; API di Threads</span></div>
-    <div class="stat reveal"><b>11.00</b><span>Dracin ID tayang tiap hari, WIB</span></div>
+<section id="hero">
+  <div>
+    <div class="coord">07°32′S 110°49′E · SUKOHARJO, INDONESIA</div>
+    <div class="avail"><span class="dot"></span> Open for new projects</div>
+    <h1>Brands with a pulse.<em>Not just a logo file.</em></h1>
+    <p class="lede">I'm Inung — a brand identity designer who takes the work seriously and the small talk less so. Identity systems, social content, and print that actually get used.</p>
+    <div class="btns"><a href="#works" class="btn-p">See the work</a><a href="#contact" class="btn-g">Let's talk →</a></div>
   </div>
-
-  <h2>Mulai dari sini</h2>
-  <a class="card hero-card reveal" style="--edge:var(--gold)" href="https://www.threads.com/@maxinung">
-    <div class="badge">🎁</div>
-    <div><span class="tag">Gratis · tiap hari</span><b>Gratisan AI &amp; API</b>
-    <p>Tools dan layanan gratis tanpa kartu kredit, saya kurasi dan bagikan di Threads. Tinggal klaim, langsung pakai.</p></div>
-    <div class="arrow">→</div>
-  </a>
-
-
-  <h2>Portofolio desain</h2>
-  <div class="filters" id="filters">
-    <button class="on" data-f="all">Semua</button>
-    <button data-f="kaos">Desain kaos</button>
-    <button data-f="digital">Produk digital</button>
-    <button data-f="vektor">Vektor &amp; animasi</button>
+  <div class="panel">
+    <div class="panel-h">At a glance</div>
+    <div class="stats">
+      <div class="stat"><b>5+</b><span>Years</span></div><div class="stat"><b>80+</b><span>Projects</span></div>
+      <div class="stat"><b>40+</b><span>Clients</span></div><div class="stat"><b>8</b><span>Live brands</span></div>
+    </div>
+    <div class="tags"><span class="tag">Brand Identity</span><span class="tag">Social Media</span>
+      <span class="tag">Print & Packaging</span><span class="tag">Menu Design</span></div>
   </div>
-  <div class="gallery" id="gallery">
-    <a class="work reveal" data-cat="kaos" href="https://www.teepublic.com/user/nolkaluka">
-      <img src="karya/fox.png" alt="Desain kaos rubah vintage minimalis"><span class="kind">Kaos</span>
-      <div class="cap"><b>Let the Path Unfold</b><span>Vintage minimalis · TeePublic</span></div></a>
-    <a class="work reveal" data-cat="kaos" href="https://www.teepublic.com/user/nolkaluka">
-      <img src="karya/moon.png" alt="Desain kaos bulan dan mawar"><span class="kind">Kaos</span>
-      <div class="cap"><b>This Was All for You</b><span>Bulan &amp; mawar · TeePublic</span></div></a>
-    <a class="work reveal" data-cat="digital" href="https://maxinung.gumroad.com/l/ltsvsu">
-      <img style="object-fit:cover" src="karya/batik.jpg" alt="Motif batik mega mendung"><span class="kind">Digital</span>
-      <div class="cap"><b>Batik Heritage</b><span>Paket motif batik · Gumroad</span></div></a>
-    <a class="work reveal" data-cat="digital" href="https://maxinung.gumroad.com/l/ltirfj">
-      <div class="tile-art film-art">🎞️</div><span class="kind">Digital</span>
-      <div class="cap"><b>Warm Film Bundle</b><span>Preset film hangat · Gumroad</span></div></a>
-    <a class="work reveal" data-cat="vektor" href="https://www.teepublic.com/user/nolkaluka">
-      <img style="object-fit:cover" src="karya/ramadan.jpg" alt="Ilustrasi vektor lentera fanous Ramadan"><span class="kind">Vektor</span>
-      <div class="cap"><b>Lentera Fanous</b><span>Ilustrasi vektor seri Ramadan</span></div></a>
-    <a class="work reveal" data-cat="vektor" href="https://www.youtube.com/@LittleLanternID">
-      <img style="object-fit:cover" src="karya/lantern.jpg" alt="Banner channel Little Lantern"><span class="kind">Animasi</span>
-      <div class="cap"><b>Little Lantern</b><span>Cerita animasi · YouTube</span></div></a>
-  </div>
+</section>
+<div class="ticker"><div id="tick"></div></div>
 
-  <h2 id="portofolio-template">Portofolio template</h2>
-  <div class="about reveal" style="margin-bottom:16px">Template yang saya desain sendiri — <b>sosial media, presentasi, dokumen, dan poster</b> — siap disesuaikan untuk usaha dan acara di Indonesia.</div>
-  <div class="gallery">
-    <a class="work reveal" href="https://canva.link/d6nyphytkuwru8h">
-      <img src="portofolio/presentasi-umkm.jpg" alt="Template presentasi bisnis UMKM 6 slide" loading="lazy"><span class="kind">Presentasi</span>
-      <div class="cap"><b>Presentasi Bisnis UMKM</b><span>Slide 16:9 · 6 halaman</span></div></a>
-    <a class="work reveal" href="https://canva.link/ho34t70pk5he6qp">
-      <img src="portofolio/dokumen-a4.jpg" alt="Template resume dan invoice A4" loading="lazy"><span class="kind">Dokumen</span>
-      <div class="cap"><b>Resume + Invoice</b><span>Dokumen bisnis A4 · 2 halaman</span></div></a>
-    <a class="work reveal" href="https://canva.link/ho1xtz36zif3zbx">
-      <img src="portofolio/poster-ramadan.jpg" alt="Poster buka bersama dan kajian Ramadan" loading="lazy"><span class="kind">Poster</span>
-      <div class="cap"><b>Poster Ramadan</b><span>Poster acara A4 · siap cetak</span></div></a>
-    <a class="work reveal" href="https://maxinung.gumroad.com/l/ltsvsu">
-      <img src="portofolio/batik-grid.jpg" alt="Grid 33 motif batik Heritage" loading="lazy"><span class="kind">Katalog</span>
-      <div class="cap"><b>Batik Heritage</b><span>Grid motif batik orisinal</span></div></a>
-    <a class="work reveal" href="#portofolio-template">
-      <img src="portofolio/senja-menu.jpg" alt="Cover carousel menu Senja Coffee" loading="lazy"><span class="kind">Sosmed</span>
-      <div class="cap"><b>Senja Coffee — Menu</b><span>Carousel Instagram kafe</span></div></a>
-    <a class="work reveal" href="#portofolio-template">
-      <img src="portofolio/senja-matcha.jpg" alt="Halaman menu Matcha Latte Senja Coffee" loading="lazy"><span class="kind">Sosmed</span>
-      <div class="cap"><b>Senja Coffee — Matcha Latte</b><span>Halaman menu &amp; harga</span></div></a>
-    <a class="work reveal" href="#portofolio-template">
-      <img src="portofolio/senja-brew.jpg" alt="Cover carousel edukasi kopi Know Your Brew" loading="lazy"><span class="kind">Sosmed</span>
-      <div class="cap"><b>Know Your Brew</b><span>Carousel edukasi kopi</span></div></a>
-    <a class="work reveal" href="#portofolio-template">
-      <img src="portofolio/senja-promo.jpg" alt="Story promo Senja Coffee This Week Only" loading="lazy"><span class="kind">Story</span>
-      <div class="cap"><b>Senja Coffee — Promo</b><span>Story promo mingguan</span></div></a>
-    <a class="work reveal" href="https://maxinung.gumroad.com/l/ltsvsu">
-      <img src="portofolio/kawung.jpg" alt="Motif kawung dalam tiga warna" loading="lazy"><span class="kind">Sosmed</span>
-      <div class="cap"><b>Kawung Colourways</b><span>Pin vertikal · motif orisinal</span></div></a>
-    <a class="work reveal" href="https://www.teepublic.com/user/nolkaluka">
-      <img src="karya/moon.png" alt="Desain line art bulan dan mawar" loading="lazy"><span class="kind">Line art</span>
-      <div class="cap"><b>Moon &amp; Rose</b><span>Line art minimalis</span></div></a>
+<section id="about" class="s">
+  <div class="si">
+    <p class="label">About</p>
+    <div class="grid2">
+      <div>
+        <h2 class="stitle">Design like it <em style="color:var(--amber)">means something.</em></h2>
+        <div class="bio" style="margin-top:24px;">
+          <p>I'm Inung — a brand identity designer who <span class="quip">takes the craft seriously and takes myself a little less seriously.</span> Every project starts with a real problem to solve, not a mood board of pretty logos.</p>
+          <p>The result: identity systems that hold up under pressure — on a billboard, a business card, or a phone screen — with a bit of personality baked in, not bolted on after the fact.</p>
+        </div>
+        <div class="howistack">
+          <div class="howi"><b>Based in</b> Sukoharjo, Central Java, Indonesia</div>
+          <div class="howi"><b>Serves</b> SMBs and startups across F&amp;B, retail, and lifestyle</div>
+          <div class="howi"><b>Tools</b> Affinity by Canva, Illustrator, Photoshop</div>
+        </div>
+      </div>
+      <div class="exp">
+        <div class="ec"><span class="ic">⬡</span><h3>Brand Identity</h3><p>Logo systems and guidelines that hold up whether they're on a billboard or a business card.</p></div>
+        <div class="ec"><span class="ic">◈</span><h3>Social Media</h3><p>Feed and story content built to stop the scroll — and stay on-brand while doing it.</p></div>
+        <div class="ec"><span class="ic">▬</span><h3>Banner Design</h3><p>Outdoor, roll-up, and web banners that get noticed from across the room.</p></div>
+        <div class="ec"><span class="ic">📖</span><h3>Menu Books</h3><p>Print-ready menus for cafés and restaurants — from concept to press-ready file.</p></div>
+      </div>
+    </div>
   </div>
+</section>
 
-  <h2>Beli karyaku</h2>
-  <a class="card reveal" style="--edge:var(--ember);--chip:linear-gradient(135deg,#ff5c28,#ff4d8d);--wash:rgba(255,92,40,.18)" href="https://www.teepublic.com/user/nolkaluka">
-    <div class="badge">👕</div>
-    <div><b>TeePublic — NOLKALUKA</b><p>23 desain kaos: vintage minimalis, dark metal, dan lainnya.</p></div>
-    <div class="arrow">→</div>
-  </a>
-  <div class="grid">
-    <a class="card reveal" style="--edge:var(--gold);--wash:rgba(242,182,60,.18)" href="https://maxinung.gumroad.com/l/ltirfj">
-      <div class="badge">🎞️</div>
-      <div><b>Warm Film Bundle</b><p>Preset film hangat buat foto &amp; video, di Gumroad.</p></div>
-      <div class="arrow">→</div>
+<section id="works" class="s">
+  <div class="si">
+    <p class="label">Selected Work</p>
+    <h2 class="stitle">The work <em style="color:var(--amber)">speaks.</em></h2>
+    <div class="wgrid8" id="wgrid"></div>
+  </div>
+</section>
+
+<section id="clients" class="s" style="padding:60px 0;">
+  <div class="si">
+    <p class="label" style="text-align:center;">Brands I've helped build</p>
+    <div class="crow" id="crow"></div>
+  </div>
+</section>
+
+
+<section id="portofolio-template" class="s">
+  <div class="si">
+    <p class="label">Portofolio Template</p>
+    <h2 class="stitle">Templates, <em style="color:var(--amber)">ready to use.</em></h2>
+    <p class="lede" style="margin-top:18px;">Template yang saya desain sendiri — sosial media, presentasi, dokumen, dan poster — siap disesuaikan untuk usaha dan acara di Indonesia.</p>
+    <div class="tgrid"><a class="tcard" href="https://canva.link/d6nyphytkuwru8h"><img src="portofolio/presentasi-umkm.jpg" alt="Presentasi Bisnis UMKM" loading="lazy"><span class="kind">Presentasi</span><div class="cap"><b>Presentasi Bisnis UMKM</b><span>Slide 16:9 · 6 halaman</span></div></a>
+<a class="tcard" href="https://canva.link/ho34t70pk5he6qp"><img src="portofolio/dokumen-a4.jpg" alt="Resume + Invoice" loading="lazy"><span class="kind">Dokumen</span><div class="cap"><b>Resume + Invoice</b><span>Dokumen bisnis A4 · 2 halaman</span></div></a>
+<a class="tcard" href="https://canva.link/ho1xtz36zif3zbx"><img src="portofolio/poster-ramadan.jpg" alt="Poster Ramadan" loading="lazy"><span class="kind">Poster</span><div class="cap"><b>Poster Ramadan</b><span>Poster acara A4 · siap cetak</span></div></a>
+<a class="tcard" href="https://maxinung.gumroad.com/l/ltsvsu"><img src="portofolio/batik-grid.jpg" alt="Batik Heritage" loading="lazy"><span class="kind">Katalog</span><div class="cap"><b>Batik Heritage</b><span>Grid motif batik orisinal</span></div></a>
+<a class="tcard" href="#portofolio-template"><img src="portofolio/senja-menu.jpg" alt="Senja Coffee — Menu" loading="lazy"><span class="kind">Sosmed</span><div class="cap"><b>Senja Coffee — Menu</b><span>Carousel Instagram kafe</span></div></a>
+<a class="tcard" href="#portofolio-template"><img src="portofolio/senja-matcha.jpg" alt="Senja Coffee — Matcha Latte" loading="lazy"><span class="kind">Sosmed</span><div class="cap"><b>Senja Coffee — Matcha Latte</b><span>Halaman menu &amp; harga</span></div></a>
+<a class="tcard" href="#portofolio-template"><img src="portofolio/senja-brew.jpg" alt="Know Your Brew" loading="lazy"><span class="kind">Sosmed</span><div class="cap"><b>Know Your Brew</b><span>Carousel edukasi kopi</span></div></a>
+<a class="tcard" href="#portofolio-template"><img src="portofolio/senja-promo.jpg" alt="Senja Coffee — Promo" loading="lazy"><span class="kind">Story</span><div class="cap"><b>Senja Coffee — Promo</b><span>Story promo mingguan</span></div></a>
+<a class="tcard" href="https://maxinung.gumroad.com/l/ltsvsu"><img src="portofolio/kawung.jpg" alt="Kawung Colourways" loading="lazy"><span class="kind">Sosmed</span><div class="cap"><b>Kawung Colourways</b><span>Pin vertikal · motif orisinal</span></div></a>
+<a class="tcard" href="https://www.teepublic.com/user/nolkaluka"><img src="karya/moon.png" alt="Moon &amp; Rose" loading="lazy"><span class="kind">Line art</span><div class="cap"><b>Moon &amp; Rose</b><span>Line art minimalis</span></div></a></div>
+  </div>
+</section>
+
+<section id="freebies" class="s">
+  <div class="si">
+    <p class="label">Gratisan &amp; Toko</p>
+    <h2 class="stitle">Free stuff, <em style="color:var(--amber)">every day.</em></h2>
+    <a class="free-hero" href="https://www.threads.com/@maxinung">
+      <b>🎁 Gratisan AI &amp; API tiap hari</b>
+      <p>Tools dan layanan gratis tanpa kartu kredit, saya kurasi dan bagikan di Threads. Tinggal klaim, langsung pakai.</p>
     </a>
-    <a class="card reveal" style="--edge:var(--teal);--chip:linear-gradient(135deg,#19d3b4,#0e8f7a);--wash:rgba(25,211,180,.16)" href="https://maxinung.gumroad.com/l/ltsvsu">
-      <div class="badge">🌺</div>
-      <div><b>Batik Heritage</b><p>Paket motif batik digital, di Gumroad.</p></div>
-      <div class="arrow">→</div>
-    </a>
+    <div class="linkrow">
+      <a class="lcard" href="https://www.teepublic.com/user/nolkaluka"><b>👕 TeePublic — NOLKALUKA</b><span>27 desain kaos: vintage minimalis &amp; dark metal</span></a>
+      <a class="lcard" href="https://maxinung.gumroad.com"><b>🛒 Gumroad</b><span>Warm Film Bundle, Batik Heritage, dan produk digital lainnya</span></a>
+      <a class="lcard" href="https://www.facebook.com/profile.php?id=100088277198082"><b>🎬 Dracin ID — Facebook</b><span>Drama pendek dubbing Indonesia, tiap hari 11.00 WIB</span></a>
+      <a class="lcard" href="https://www.youtube.com/@LittleLanternID"><b>🏮 Little Lantern — YouTube</b><span>Cerita animasi pendek berbahasa Inggris</span></a>
+      <a class="lcard" href="https://www.instagram.com/maxinung"><b>📷 Instagram</b><span>@maxinung</span></a>
+      <a class="lcard" href="https://x.com/maxinung"><b>𝕏 X</b><span>@maxinung — freebies in English too</span></a>
+    </div>
   </div>
-  <a class="card reveal" style="--edge:var(--violet);--chip:linear-gradient(135deg,#7c5cff,#4a2fd6);--wash:rgba(124,92,255,.18);margin-top:12px" href="https://maxinung.gumroad.com">
-    <div class="badge">🛒</div>
-    <div><b>Semua produk di Gumroad</b><p>Lihat katalog produk digital lainnya.</p></div>
-    <div class="arrow">→</div>
-  </a>
+</section>
 
-  <h2>Konten</h2>
-  <a class="card reveal" style="--edge:var(--pink);--chip:linear-gradient(135deg,#ff4d8d,#c2185b);--wash:rgba(255,77,141,.16)" href="https://www.facebook.com/profile.php?id=100088277198082">
-    <div class="badge">🎬</div>
-    <div><b>Dracin ID — Facebook</b><p>Drama pendek fantasi &amp; kultivasi, dubbing Indonesia, tayang tiap hari jam 11.00 WIB.</p></div>
-    <div class="arrow">→</div>
-  </a>
-  <a class="card reveal" style="--edge:var(--gold);--wash:rgba(242,182,60,.18)" href="https://www.youtube.com/@LittleLanternID">
-    <div class="badge">🏮</div>
-    <div><b>Little Lantern — YouTube</b><p>Cerita animasi pendek berbahasa Inggris, selalu ada pelajarannya.</p></div>
-    <div class="arrow">→</div>
-  </a>
-
-  <h2>Ikuti saya</h2>
-  <div class="grid">
-    <a class="card reveal" style="--edge:var(--ink)" href="https://www.threads.com/@maxinung">
-      <div class="badge" style="--chip:linear-gradient(135deg,#f5f1e8,#b9b2a4)">🧵</div>
-      <div><b>Threads</b><p>@maxinung</p></div><div class="arrow">→</div>
-    </a>
-    <a class="card reveal" style="--edge:var(--pink);--chip:linear-gradient(135deg,#feda75,#fa7e1e,#d62976,#962fbf);--wash:rgba(214,41,118,.16)" href="https://www.instagram.com/maxinung">
-      <div class="badge">📷</div>
-      <div><b>Instagram</b><p>@maxinung</p></div><div class="arrow">→</div>
-    </a>
+<section id="contact" class="s">
+  <div class="si">
+    <div class="grid3">
+      <div>
+        <p class="label">Say Hello</p>
+        <h2 class="stitle">Let's build something <em style="color:var(--coral)">worth bragging about.</em></h2>
+        <p class="lede" style="margin-top:20px;">Got a brand that needs a real identity, not just a logo? Tell me what you're working on — I read every message myself, no account managers in between.</p>
+        <div class="info">
+          <div class="irow"><b>Email</b><a href="mailto:inungryanto17@gmail.com">inungryanto17@gmail.com</a></div>
+          <div class="irow"><b>Location</b><span>Sukoharjo, Central Java, Indonesia</span></div>
+          <div class="irow"><b>Elsewhere</b>
+            <div class="soc"><a href="https://www.instagram.com/maxinung/" target="_blank" rel="noopener" class="sl">IG</a><a href="https://www.behance.net/maxinung" target="_blank" rel="noopener" class="sl">Bē</a><a href="https://x.com/maxinung" target="_blank" rel="noopener" class="sl">X</a><a href="https://www.linkedin.com/in/maxinung/" target="_blank" rel="noopener" class="sl">in</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3 style="font-size:.95rem;font-weight:800;margin-bottom:22px;">Send a brief</h3>
+        <form onsubmit="handleSubmit(event)">
+          <div class="fr">
+            <div class="ff"><label>Name</label><input type="text" placeholder="Your name" required/></div>
+            <div class="ff"><label>Email</label><input type="email" placeholder="you@company.com" required/></div>
+            <div class="ff full"><label>Service</label><select>
+              <option>Brand Identity & Logo</option><option>Social Media Design</option>
+              <option>Banner Design</option><option>Menu Book Design</option><option>Something else</option>
+            </select></div>
+            <div class="ff full"><label>The Brief</label><textarea placeholder="What are you building, and what's it need to do?" required></textarea></div>
+          </div>
+          <button type="submit" class="submit">Send it over</button>
+          <p class="note">Replies within 24 hours · No spam, just work talk</p>
+        </form>
+      </div>
+    </div>
   </div>
-  <a class="card reveal" style="--edge:var(--ink);--chip:linear-gradient(135deg,#3a3a44,#101014);margin-top:12px" href="https://x.com/maxinung">
-    <div class="badge">𝕏</div>
-    <div><b>X</b><p>@maxinung — gratisan juga dibagikan di sini, versi Inggris.</p></div>
-    <div class="arrow">→</div>
-  </a>
+</section>
 
-  <h2>Tentang</h2>
-  <div class="about reveal"><b>Maxinung</b> — IT support dari Sukoharjo, Indonesia. Di luar kerjaan IT, saya membangun <b>Max Studio</b>: studio kecil berisi tim AI yang membantu produksi desain, produk digital, dan konten. Halaman ini rumahnya semua itu.</div>
+<section id="cta">
+  <div class="cta-glow"></div>
+  <p class="label" style="position:relative;z-index:1;justify-content:center;display:flex;">Ready when you are</p>
+  <h2 class="cta-t">Good brands don't happen by accident. <em>Bad ones do.</em></h2>
+  <p class="cta-sub">Brand, campaign, or menu — bring the idea. I'll bring the system, the kerning, and the bad jokes.</p>
+  <div class="btns" style="position:relative;z-index:1;justify-content:center;">
+    <a href="#contact" class="btn-p">Start a project</a>
+    <a href="mailto:inungryanto17@gmail.com" class="btn-g">inungryanto17@gmail.com</a>
+  </div>
+</section>
 
-  <footer><span class="big">MAXINUNG.CV</span>© 2026 Maxinung · Dibuat di Sukoharjo</footer>
-</main>
+<footer>
+  <div class="foot-g">
+    <div class="fbrand"><div class="fl">maxi<b>.</b>nung</div>
+      <p>Brand identity designer based in Sukoharjo, Indonesia. Building visual systems that are honest, intentional, and hard to forget.</p></div>
+    <div class="fcol"><h4>Navigate</h4><ul><li><a href="#about">About</a></li><li><a href="#works">Work</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div class="fcol"><h4>Services</h4><ul><li><a href="#works">Brand Identity</a></li><li><a href="#works">Social Media</a></li><li><a href="#works">Banner Design</a></li><li><a href="#works">Menu Books</a></li></ul></div>
+    <div class="fcol"><h4>Connect</h4><ul><li><a href="https://www.instagram.com/maxinung/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/maxinung" target="_blank" rel="noopener">Behance</a></li><li><a href="https://x.com/maxinung" target="_blank" rel="noopener">X</a></li><li><a href="https://www.linkedin.com/in/maxinung/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:inungryanto17@gmail.com">Email</a></li></ul></div>
+  </div>
+  <div class="fbottom"><span class="fcopy">© 2026 maxinung — All rights reserved</span><span class="fmade">Designed &amp; built by maxinung</span></div>
+</footer>
+
+<div class="backdrop" id="backdrop" onclick="if(event.target===this)closeCase()">
+  <div class="modal" id="modal"></div>
+</div>
+<div class="toast" id="toast">Copied</div>
+
 <script>
-const words=["Gratisan AI","Tanpa Kartu","Desain Kaos","Produk Digital","Dracin ID","Little Lantern","Max Studio"];
-const seq=words.map(w=>`<span>${w}</span><span class="s">✦</span>`).join("");
-document.getElementById("track").innerHTML=seq+seq;
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.05});
-document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-const glow=document.getElementById("glow");
-addEventListener("pointermove",e=>{
-  glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px";
-  const c=e.target.closest("a.card");
-  if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");c.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%")}
-},{passive:true});
+const works=[
+{id:'cempe',name:'Cempe <b>Ringas</b>',cat:'Livestock & Fresh Meat',size:'wide',
+ grad:'linear-gradient(120deg,#0A0A0C 10%,#0F6B39 75%,#AEC43E 130%)',nameCss:'font-weight:800;font-size:2.2rem;letter-spacing:-.02em;',
+ blurb:'Full identity for a livestock trader — from live goats to fresh cuts, farm to table.',
+ bannerGrad:'linear-gradient(160deg,#0F6B39 0%,rgba(15,107,57,.25) 55%,#0A0A0C 100%)',
+ brief:'Position a livestock trading business as trustworthy and modern, without losing its warm, personal farmer roots. Buyers range from individual qurban/akikah customers to wholesale traders and breeders.',
+ palette:[{hex:'#0F6B39',name:'Pasture Green'},{hex:'#AEC43E',name:'Sunrise Lime'},{hex:'#F5EB29',name:'Golden Hour'},{hex:'#231F20',name:'Ink Black'}],type:{a:'Bottle Coffee',b:'TikTok Sans'},
+ tools:['Illustrator','Photoshop','Affinity'],quote:'From a two-color sketch to farm signage, packaging, and vehicle livery — one system that scales with the herd.',
+ gallery:[{s:'big',c:'Packaging — retail-ready pouch'},{s:'wide',c:'Farm signage in context'},{s:'',c:'Business card'},{s:'',c:'Merchandise — apron & tee'},{s:'wide',c:'Vehicle livery'},{s:'',c:'Community badge sticker'}]},
+{id:'seblak',name:'SEBLAK MAMAYO',cat:'F&B · Street Food',size:'',
+ grad:'linear-gradient(135deg,#0A0A0C 15%,#B5451B 90%)',nameCss:'font-weight:800;font-size:1.5rem;text-transform:uppercase;',
+ blurb:'Bold, spicy branding for a seblak & bakso aci warung with a growing following.',
+ bannerGrad:'linear-gradient(160deg,#B5451B 0%,rgba(181,69,27,.25) 55%,#0A0A0C 100%)',
+ brief:'Give a growing seblak & bakso aci warung a look that matches how spicy and fun the food actually is, while still feeling trustworthy enough for repeat customers.',
+ palette:[{hex:'#B5451B',name:'Chili Brick'},{hex:'#E8703A',name:'Warm Ember'},{hex:'#FCE0C8',name:'Cream Broth'},{hex:'#231F20',name:'Char Black'}],type:{a:'Anton',b:'DM Sans'},
+ tools:['Illustrator','Photoshop'],quote:'Packaging and signage that make people crave seblak before they even taste it.',
+ gallery:[{s:'big',c:'Packaging pouch'},{s:'wide',c:'Warung signage'},{s:'',c:'Business card'},{s:'',c:'Social template'},{s:'wide',c:'Delivery sticker'},{s:'',c:'Menu card'}]},
+{id:'penthol',name:'Penthol Pakde',cat:'F&B · Street Food',size:'',
+ grad:'linear-gradient(135deg,#0A0A0C 15%,#8A5A2B 90%)',nameCss:"font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.6rem;",
+ blurb:'A neighborhood cilok favorite gets an identity as fun as the snack itself.',
+ bannerGrad:'linear-gradient(160deg,#8A5A2B 0%,rgba(138,90,43,.25) 55%,#0A0A0C 100%)',
+ brief:'Turn a beloved neighborhood cilok cart into a brand with its own identity — playful enough for kids, credible enough for regular adult customers.',
+ palette:[{hex:'#8A5A2B',name:'Toasted Caramel'},{hex:'#D9A15C',name:'Golden Cilok'},{hex:'#F3E6D3',name:'Soft Sand'},{hex:'#2A1B0E',name:'Deep Roast'}],type:{a:'Fraunces Italic',b:'JetBrains Mono'},
+ tools:['Illustrator','Photoshop'],quote:'A cart-side snack gets a name people actually remember.',
+ gallery:[{s:'big',c:'Cart signage'},{s:'wide',c:'Packaging cup'},{s:'',c:'Sticker'},{s:'',c:'Apron'},{s:'wide',c:'Banner'},{s:'',c:'Business card'}]},
+{id:'esteh',name:'Es Teh Wasgitel',cat:'F&B · Beverage Franchise',size:'wide',
+ grad:'linear-gradient(120deg,#0A0A0C 10%,#0E6E6E 70%,#8FD19E 130%)',nameCss:'font-weight:800;font-size:2.1rem;letter-spacing:-.02em;',
+ blurb:'A drink brand built to look consistent across every franchise location.',
+ bannerGrad:'linear-gradient(160deg,#0E6E6E 0%,rgba(14,110,110,.25) 55%,#0A0A0C 100%)',
+ brief:'Build one identity flexible enough to stay consistent across multiple franchise outlets, while staying fresh and thirst-quenching.',
+ palette:[{hex:'#0E6E6E',name:'Iced Teal'},{hex:'#8FD19E',name:'Fresh Mint'},{hex:'#E7F7EE',name:'Morning Frost'},{hex:'#123B2E',name:'Deep Leaf'}],type:{a:'Bricolage Grotesque',b:'JetBrains Mono'},
+ tools:['Illustrator','Photoshop'],quote:"One cup, same brand, every branch — no matter who's behind the counter.",
+ gallery:[{s:'big',c:'Cup design'},{s:'wide',c:'Franchise signage'},{s:'',c:'Menu board'},{s:'',c:'Uniform'},{s:'wide',c:'Banner'},{s:'',c:'Social template'}]},
+{id:'alizedia',name:'Alizedia',cat:'Retail · Multi-category',size:'',
+ grad:'linear-gradient(135deg,#0A0A0C 15%,#3B2E8F 90%)',nameCss:'font-weight:700;font-size:1.5rem;letter-spacing:-.01em;',
+ blurb:'One identity holding together bags, gadgets, and electronics without feeling scattered.',
+ bannerGrad:'linear-gradient(160deg,#3B2E8F 0%,rgba(59,46,143,.25) 55%,#0A0A0C 100%)',
+ brief:"Hold together a retail brand selling bags, gadgets, and electronics under one identity that doesn't feel scattered across categories.",
+ palette:[{hex:'#3B2E8F',name:'Electric Indigo'},{hex:'#8B7FE0',name:'Soft Violet'},{hex:'#E6E1FF',name:'Pale Lilac'},{hex:'#160F3D',name:'Midnight Plum'}],type:{a:'Bricolage Grotesque',b:'JetBrains Mono'},
+ tools:['Illustrator','Figma'],quote:"Different products, one unmistakable shelf presence.",
+ gallery:[{s:'big',c:'Product tag'},{s:'wide',c:'Store signage'},{s:'',c:'Packaging'},{s:'',c:'Social ad'},{s:'wide',c:'Banner'},{s:'',c:'Business card'}]},
+{id:'nolkaluka',name:'NOLKALUKA',cat:'Apparel · Sportswear',size:'',
+ grad:'linear-gradient(135deg,#0A0A0C 15%,#D93B6C 90%)',nameCss:'font-weight:800;font-size:1.5rem;text-transform:uppercase;letter-spacing:.03em;',
+ blurb:'Ground-up identity for a running jersey label built for its first race.',
+ bannerGrad:'linear-gradient(160deg,#D93B6C 0%,rgba(217,59,108,.25) 55%,#0A0A0C 100%)',
+ brief:"Build an identity from zero for a running jersey label just launching its first collection — energetic, credible, built to grow.",
+ palette:[{hex:'#D93B6C',name:'Finish Line Pink'},{hex:'#FF9EBB',name:'Blush Sprint'},{hex:'#FFE7EE',name:'Pale Blush'},{hex:'#3A0018',name:'Deep Maroon'}],type:{a:'Bricolage Grotesque',b:'JetBrains Mono'},
+ tools:['Illustrator','Photoshop'],quote:"A jersey label's first line, branded like it's already got a following.",
+ gallery:[{s:'big',c:'Jersey mockup'},{s:'wide',c:'Hangtag'},{s:'',c:'Label'},{s:'',c:'Packaging bag'},{s:'wide',c:'Social template'},{s:'',c:'Sticker'}]},
+{id:'eyesonbook',name:"Eyes on Book",cat:"Retail · Children's Books",size:'',
+ grad:'linear-gradient(135deg,#0A0A0C 15%,#3E6FA0 90%)',nameCss:"font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.6rem;",
+ blurb:"Warm, playful branding for an imported children's bookshop.",
+ bannerGrad:'linear-gradient(160deg,#3E6FA0 0%,rgba(62,111,160,.25) 55%,#0A0A0C 100%)',
+ brief:"Make an imported children's bookshop feel warm and trustworthy to parents, and genuinely fun to kids browsing the shelves.",
+ palette:[{hex:'#3E6FA0',name:'Storybook Blue'},{hex:'#9EC1E0',name:'Sky Page'},{hex:'#EAF3FB',name:'Paper Frost'},{hex:'#12283D',name:'Ink Navy'}],type:{a:'Fraunces Italic',b:'JetBrains Mono'},
+ tools:['Illustrator','Photoshop'],quote:"A bookshop that looks as good as the stories inside it.",
+ gallery:[{s:'big',c:'Shop signage'},{s:'wide',c:'Bookmark sticker'},{s:'',c:'Packaging bag'},{s:'',c:'Social template'},{s:'wide',c:'Banner'},{s:'',c:'Business card'}]},
+{id:'pulsamania',name:'Pulsamania',cat:'Retail · Digital Services',size:'',
+ grad:'linear-gradient(135deg,#0A0A0C 15%,#2A3B7A 85%,#C9A227 140%)',nameCss:'font-weight:700;font-size:1.5rem;letter-spacing:-.01em;',
+ blurb:'From phone credit to premium devices — an identity that grows with the shop.',
+ bannerGrad:'linear-gradient(160deg,#2A3B7A 0%,rgba(42,59,122,.25) 55%,#0A0A0C 100%)',
+ brief:"Give a phone-credit and voucher shop a trustworthy identity that can grow into selling premium devices without feeling out of place.",
+ palette:[{hex:'#2A3B7A',name:'Trusted Indigo'},{hex:'#C9A227',name:'Signal Gold'},{hex:'#F5E9C8',name:'Warm Parchment'},{hex:'#141B33',name:'Deep Navy'}],type:{a:'Bricolage Grotesque',b:'JetBrains Mono'},
+ tools:['Illustrator','Photoshop'],quote:'From a five-thousand-rupiah top-up to an iPhone display case — same trusted name.',
+ gallery:[{s:'big',c:'Storefront signage'},{s:'wide',c:'Counter design'},{s:'',c:'Voucher card'},{s:'',c:'Social template'},{s:'wide',c:'Banner'},{s:'',c:'Sticker'}]},
+];
 
-// ribbon
-const rseq=words.map(w=>`<span>${w}</span><span>✦</span>`).join("");
-document.getElementById("ribbon").innerHTML=rseq+rseq;
-// rotating word
-const rot=["desain kaos","produk digital","drama pendek","animasi","preset film","motif batik"];
-let ri=0;const rotEl=document.getElementById("rotator");
-setInterval(()=>{rotEl.classList.remove("flip");void rotEl.offsetWidth;rotEl.classList.add("flip");
-  setTimeout(()=>{ri=(ri+1)%rot.length;rotEl.textContent=rot[ri]},200)},2400);
-// live WIB clock
-const clock=document.getElementById("clock");
-const tickClock=()=>clock.textContent=new Date().toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta",hour12:false});
-tickClock();setInterval(tickClock,1000);
-// count-up
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
-  const end=+e.target.dataset.count,t0=performance.now();
-  const step=t=>{const k=Math.min(1,(t-t0)/1300);e.target.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};
-  requestAnimationFrame(step)}),{threshold:.4});
-document.querySelectorAll("[data-count]").forEach(el=>cio.observe(el));
-// starfield canvas
-const cv=document.getElementById("stars"),cx=cv.getContext("2d");let W,H,pts=[];
-const resize=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;
-  pts=Array.from({length:Math.min(110,W/9)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.7+.4,v:Math.random()*.35+.08,h:[45,20,265,168][Math.random()*4|0]}))};
-resize();addEventListener("resize",resize);
-(function draw(){cx.clearRect(0,0,W,H);
-  for(const p of pts){p.y-=p.v;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}
-    cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle=`hsla(${p.h},95%,72%,.75)`;cx.shadowColor=`hsl(${p.h},95%,65%)`;cx.shadowBlur=8;cx.fill()}
-  requestAnimationFrame(draw)})();
-// ghost parallax
-const ghost=document.getElementById("ghost");
-addEventListener("scroll",()=>{ghost.style.transform=`translateY(calc(-50% - ${scrollY*.12}px))`},{passive:true});
-// 3D tilt + sparkles
-let lastSpark=0;
-addEventListener("pointermove",e=>{
-  const c=e.target.closest("a.card");
-  document.querySelectorAll("a.card").forEach(el=>{if(el!==c)el.style.transform=""});
-  if(c&&matchMedia("(hover:hover)").matches){const r=c.getBoundingClientRect();
-    const rx=((e.clientY-r.top)/r.height-.5)*-7,ry=((e.clientX-r.left)/r.width-.5)*7;
-    c.style.transform=`perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-3px) scale(1.015)`}
-  const now=performance.now();
-  if(now-lastSpark>90){lastSpark=now;const sp=document.createElement("div");sp.className="spark";sp.textContent="✦";
-    sp.style.left=e.clientX+"px";sp.style.top=e.clientY+"px";
-    sp.style.setProperty("--dx",(Math.random()*70-35)+"px");sp.style.setProperty("--dy",(-30-Math.random()*50)+"px");
-    document.body.appendChild(sp);setTimeout(()=>sp.remove(),820)}
-},{passive:true});
+function buildWorks(){
+  const g=document.getElementById('wgrid');
+  g.innerHTML=works.map((w,i)=>`
+    <div class="tile ${w.size}" style="background:${w.grad}" onclick="openCase(${i})">
+      <div class="cat">${w.cat}</div>
+      <div class="tname" style="${w.nameCss}">${w.name}</div>
+      <div class="blurb">${w.blurb}</div>
+    </div>`).join('');
+  document.getElementById('crow').innerHTML=works.map(w=>`<span class="cname">${w.name.replace(/<[^>]+>/g,'')}</span>`).join('');
+}
 
-// portfolio filter
-document.getElementById("filters").addEventListener("click",e=>{
-  const b=e.target.closest("button");if(!b)return;
-  document.querySelectorAll("#filters button").forEach(x=>x.classList.toggle("on",x===b));
-  document.querySelectorAll("#gallery .work").forEach(w=>{
-    w.classList.toggle("hide",b.dataset.f!=="all"&&w.dataset.cat!==b.dataset.f)});
+let currentIndex=0;
+function openCase(i){
+  currentIndex=i;
+  const w=works[i];
+  document.getElementById('modal').style.background=`radial-gradient(ellipse 520px 320px at 50% 0%, ${w.palette[0].hex}2E, var(--void) 70%)`;
+  document.getElementById('modal').innerHTML=`
+    <div class="banner" style="background:${w.bannerGrad}">
+      <button class="close" onclick="closeCase()">✕</button>
+      <div class="m-cat">${w.cat}</div>
+      <div class="m-title">${w.name}</div>
+    </div>
+    <div class="bento">
+      <div class="cell hero-cell"><div class="ph-icon">🖼</div><p>Hero shot — main deliverable photo (packaging, signage, or best mockup), ~21:9</p></div>
+      <div class="cell brief-cell"><h4>Brief & Challenge</h4><p>${w.brief}</p></div>
+      <div class="cell pal-cell"><h4>Palette · tap to steal the hex</h4>
+        <div class="palrow">${w.palette.map(c=>`<div class="palcard" onclick="copyHex('${c.hex}')"><div class="sw" style="background:${c.hex}"></div><div class="cname">${c.name}</div><div class="chex">${c.hex}</div></div>`).join('')}</div>
+      </div>
+      <div class="cell type-cell"><h4>Typography</h4><div class="f1">${w.type.a}</div><div class="f2">${w.type.b}</div></div>
+      <div class="cell tools-cell"><h4>Tools</h4>${w.tools.map(t=>`<span>${t}</span>`).join('')}</div>
+      <div class="cell quote-cell"><h4>Result</h4><p>"${w.quote}"</p></div>
+      <div class="cell wild-cell"><h4>In the Wild</h4>
+        <div class="wgrid">${w.gallery.map(g=>`<div class="witem ${g.s}"><div class="ph">🖼</div><div class="cap">${g.c}</div></div>`).join('')}</div>
+      </div>
+    </div>
+    <div class="modalnav">
+      <button class="navbtn" onclick="prevCase()">← Prev</button>
+      <span class="navcount">${i+1} / ${works.length}</span>
+      <button class="navbtn" onclick="nextCase()">Next →</button>
+    </div>`;
+  document.getElementById('backdrop').classList.add('open');
+  document.getElementById('backdrop').scrollTop=0;
+  document.body.style.overflow='hidden';
+}
+function nextCase(){openCase((currentIndex+1)%works.length);}
+function prevCase(){openCase((currentIndex-1+works.length)%works.length);}
+function closeCase(){document.getElementById('backdrop').classList.remove('open');document.body.style.overflow='';}
+function copyHex(hex){
+  try{navigator.clipboard.writeText(hex);}catch(e){}
+  const t=document.getElementById('toast');
+  t.textContent='Copied '+hex;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),1400);
+}
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('backdrop').classList.contains('open'))return;
+  if(e.key==='Escape')closeCase();
+  if(e.key==='ArrowRight')nextCase();
+  if(e.key==='ArrowLeft')prevCase();
 });
+
+function buildTicker(){
+  const words=['Brand Identity','Social Media','Print Design','Banner Design','Menu Books','Packaging'];
+  const c=[...words,...words,...words].map(w=>`<span>${w}</span>`).join('');
+  document.getElementById('tick').innerHTML=c+c;
+}
+
+function handleSubmit(e){e.preventDefault();const b=e.target.querySelector('.submit');b.textContent='Sending...';
+  setTimeout(()=>{b.textContent='Message Sent ✓';},1000);}
+
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('solid',window.scrollY>40),{passive:true});
+
+buildWorks();buildTicker();
 </script>
 </body>
 </html>
